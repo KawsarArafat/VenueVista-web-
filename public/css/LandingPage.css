@@ -1,0 +1,192 @@
+:root {
+    --primary-color: #45A6DB;
+    --secondary-color: #114964;
+    --accent-color: #f6c90e;
+    --text-color: #333;
+    --bg-color: #fff;
+    --button-bg: var(--primary-color);
+    --button-text: #fff;
+    --footer-bg: #222;
+    --footer-text: #ddd;
+}
+
+[data-theme="dark-theme"] {
+    --primary-color: #4dd4ac;
+    --secondary-color: #1a1f26;
+    --accent-color: #ffd93d;
+    --text-color: #e8e8e8;
+    --bg-color: #0f1419;
+    --button-bg: #4dd4ac;
+    --button-text: #000;
+    --footer-bg: #1a1f26;
+    --footer-text: #c5c5c5;
+}
+a{
+    text-decoration: none;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding: 2rem;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    color: var(--button-text);
+}
+
+header .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+header img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+header nav ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+header nav ul li a {
+    color: var(--button-text);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+.theme-toggle-btn {
+    all: unset;
+    cursor: pointer;
+    padding: 0.5em 1.5em;
+    background-color: var(--accent-color);
+    color: #000;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.theme-toggle-btn:hover {
+    background-color: var(--accent-color);
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 3rem 0;
+}
+
+main section {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+main section h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+main section p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+
+.login-option {
+    display: flex;
+    gap: 1rem;
+}
+
+.login-option a button {
+    all: unset;
+    cursor: pointer;
+    padding: 0.8em 2em;
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border-radius: 8px;
+    font-weight: 600;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.login-option a button:hover {
+    transform: scale(1.05);
+    background-color: var(--accent-color);
+    color: #000;
+}
+
+.image-container img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    text-align: center;
+    padding: 1.5rem 0;
+    border-radius: 10px;
+    margin-top: 2rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.footer-links li a {
+    color: var(--footer-text);
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links li a:hover {
+    color: var(--accent-color);
+}

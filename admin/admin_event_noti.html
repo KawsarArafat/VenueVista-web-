@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Searching</title>
+    <link rel="stylesheet" href="admin_event_noti.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="../admin/admin_search_ground.html"><img class="back-arrow" src="../back-arrow.png" alt="back-arrow"></a>
+            <div class="title">Events Details</div>
+        </div>
+        <button class="add-event-btn" id="addEventBtn">+ Add Event</button>
+        <div class="content">
+            <input type="text" class="search-bar" id='searchInput' placeholder="Search By Area">
+            <input type="date" class="search-date" id='searchDate' placeholder="Date">
+            <div class="options">
+                <!-- Options go here -->
+            </div>
+            <div class="ground-cards">
+                <!-- Cards go here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Structure -->
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            
+            <div id="modalDetails">
+                <!-- Event booking details will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="./admin_event_noti.js"></script>
+</body>
+</html>

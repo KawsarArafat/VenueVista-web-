@@ -1,0 +1,235 @@
+/* General Styling */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #000; /* Black background */
+  color: #fff; /* White text */
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #444;
+  background-color: #111;
+}
+
+.back-icon {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.5rem;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.back-icon:hover {
+  color: #ccc;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 auto;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  flex: 1;
+}
+
+.input-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.input-group input {
+  width: 48%;
+  padding: 15px;
+  background-color: #111;
+  border: 1px solid #444;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.options {
+  margin-top: 30px;
+}
+
+.options h2 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.option-btn1,.option-btn2,.option-btn3 {
+  padding: 15px 25px;
+  background-color: #222;
+  border: 1px solid #444;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.option-btn1:hover,.option-btn2:hover,.option-btn3:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}
+
+.resources {
+  margin-top: 30px;
+}
+
+.resources h2 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.resource-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.resource-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 1rem;
+  gap: 10px;
+}
+
+.resource-label input[type="checkbox"] {
+  display: none;
+}
+
+.custom-checkbox {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #fff;
+  background-color: transparent;
+  border-radius: 5px;
+  position: relative;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.custom-checkbox::after {
+  content: '';
+  width: 12px;
+  height: 12px;
+  background-color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  border-radius: 3px;
+  transition: transform 0.2s ease;
+}
+
+.resource-label input[type="checkbox"]:checked + .custom-checkbox::after {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.submit-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.submit-btn {
+  padding: 15px 40px;
+  background-color: #111;
+  border: 2px solid #444;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #222;
+  transform: scale(1.1);
+}
+
+/* Modal Styling */
+.modal1,.modal2,.modal3 {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+
+.modal1-content,.modal2-content,.modal3-content {
+  background-color: #111;
+  border-radius: 8px;
+  padding: 30px;
+  width: 400px;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.modal1-inputs input,.modal2-inputs input, .modal3-inputs input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  background-color: #222;
+  border: 1px solid #444;
+  border-radius: 5px;
+  color: #fff;
+}
+
+
+
+.modal1-actions,.modal2-actions, .modal3-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.cancel1-btn,.cancel2-btn ,.cancel3-btn {
+  background-color: #333;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.cancel1-btn:hover,.cancel2-btn:hover,.cancel3-btn:hover {
+  background-color: #444;
+}
+
+.submit-btn1,.submit-btn2,.submit-btn3 {
+  background-color: #333;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.submit-btn1:hover,.submit-btn2:hover,.submit-btn3:hover {
+  background-color: #222;
+}

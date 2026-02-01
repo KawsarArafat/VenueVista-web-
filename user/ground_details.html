@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ground Details</title>
+    <link rel="stylesheet" href="./ground_details.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <div class="header"><a href="../user/dashboard.html"><div class="icon"><i class="fa-solid fa-arrow-left"></i></div></a><div class="heading">Ground Details</div></div>
+    <div class="container">
+        <div class="image-section">
+            <img id="footballImage" src="" alt="Football Image">
+            <img id="badmintonImage" src="" alt="Badminton Image">
+            <img id="swimmingImage" src="" alt="Swimming Image">
+        </div>
+        <div class="all_details">
+            <div class="details">
+                <h2>Select Your Options <span class="discount" id="discount"></span></h2>
+                <div class="option">
+                    <input type="checkbox" name="ground" id="football" value="football">
+                    <label for="football">Football/Cricket</label>
+                    <input type="checkbox" name="ground" id="badminton" value="badminton"> 
+                    <label for="badminton">Badminton</label>
+                    <input type="checkbox" name="ground" id="swimming" value="swimming">
+                    <label for="swimming">Swimming</label>
+                </div>
+            </div>
+            <div class="ground_details">
+                <div class="size">
+                    <h2>Size</h2>
+                    <p>1.Football/Cricket: <span id="footballSize"></span> Ft</p>
+                    <p>2.Badminton: <span id="badmintonSize"></span> Ft</p>
+                    <p>3.Swimming: <span id="swimmingSize"></span> Ft</p>
+                </div>
+                <div class="capacity">
+                    <h2>Crowd Capacity</h2>
+                    <p>1.Football/Cricket: <span id="footballCapacity"></span></p>
+                    <p>2.Badminton: <span id="badmintonCapacity"></span></p>
+                    <p>3.Swimming: <span id="swimmingCapacity"></span></p>
+                </div>
+                <div class="shop">
+                    <h2>Shop</h2>
+                    <p id="sports_shop"></p>
+                    <p id="food_court"></p>
+                    <p id="snacks_shop"></p>
+                </div>
+                <div class="rules">
+                    <h3>General Rules</h3>
+                    <ul>
+                        <li>All users must book their slots in advance through our online system or at the ground.</li>
+                        <li>Reservations are on a first-come, first-served basis.</li>
+                        <li>Please arrive at least 15 minutes before your scheduled slot.</li>
+                        <li>Respect all players and staff. Offensive language or behavior will not be tolerated.</li>
+                        <li>Maintain sportsmanship and fair play at all times.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="fixed-button" id="fixed-button">Select first</div>
+    <script src="./ground_details.js"></script>
+</body>
+</html>

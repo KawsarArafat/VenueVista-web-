@@ -1,0 +1,133 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.left-section {
+  flex: 1;
+  background: url('login.jpg') no-repeat center center/cover;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 20%;
+  left: 10%;
+  color: white;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+.logo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin: 10px 0 0;
+}
+
+.right-section {
+  flex: 1;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+} 
+
+form {
+  width: 100%;
+  max-width: 300px;
+}
+
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4c94c9;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn.secondary {
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.btn:hover {
+  background-color: #3b7ca2;
+}
+
+.forgot-password {
+  display: block;
+  text-align: center;
+  color: #007bff;
+  text-decoration: none;
+  margin: 10px 0;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+p {
+  text-align: center;
+  margin: 15px 0 5px;
+}
+a{
+  text-decoration: none;
+  color: #f3efef;
+}
+.signup{
+  text-align: center;
+  margin: 15px 0 5px;
+  color: black;
+}
+.error-container {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  display: none; /* Initially hidden */
+  text-align: center;
+}
+
+
+
+
+

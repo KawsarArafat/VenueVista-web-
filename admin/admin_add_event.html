@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Event</title>
+    <link rel="stylesheet" href="./admin_add_event.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Add Event</h1>
+        <form id="eventForm" class="event-form">
+            <div class="form-group">
+                <label for="event-name">Event Name</label>
+                <input type="text" id="event-name" name="event-name" placeholder="Enter event name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="event-date">Event Date</label>
+                <input type="date" id="event-date" name="event-date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="event-time">Event Time</label>
+                <input type="time" id="event-time" name="event-time" required>
+            </div>
+
+            <div class="form-group">
+                <label for="event-location">Event Location</label>
+                <input type="text" id="event-location" name="event-location" placeholder="Enter event location" required>
+            </div>
+
+            <div class="form-group">
+                <label for="no-of-participants">Number of Participants</label>
+                <input type="number" id="no-of-participants" name="no-of-participants" placeholder="Enter number of participants" required>
+            </div>
+
+            <div class="form-group">
+                <label for="no-of-teams">Number of Teams</label>
+                <input type="number" id="no-of-teams" name="no-of-teams" placeholder="Enter number of teams" required>
+            </div>
+
+            <div class="form-group">
+                <label for="entry-fee">Entry Fee</label>
+                <input type="number" id="entry-fee" name="entry-fee" placeholder="Enter entry fee" required>
+            </div>
+
+            <div class="form-group">
+                <label for="event-image">Event Image</label>
+                <input type="file" id="event-image" name="event-image" accept="image/*" required>
+            </div>
+
+            <button type="submit" class="submit-btn">Add Event</button>
+        </form>
+    </div>
+    <script src="./admin_add_event.js"></script>
+</body>
+</html>

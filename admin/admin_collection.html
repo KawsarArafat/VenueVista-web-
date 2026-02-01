@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ground Booking</title>
+    <link rel="stylesheet" href="./admin_collection.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Collections</h1>
+
+        <div class="filter">
+            <div class="search">
+                <!-- <label>
+                    <input type="checkbox" name="option" value="football">Football/Cricket
+                </label>
+                <label>
+                    <input type="checkbox" name="option" value="badminton">Badminton
+                </label>
+                <label>
+                    <input type="checkbox" name="option" value="swimming">Swimming Pool
+                </label> -->
+            </div>
+            <div class="date-range">
+                <div class="first-date-div">
+                    <label for="date">First Date</label>
+                    <input type="date" placeholder="First Date" class="first-date" id="startDate">
+                </div>
+                
+                <div class="last-date-div">
+                    <label for="date">Last Date</label>
+                    <input type="date" placeholder="Last Date" class="last-date" id="endDate">
+                </div>
+            </div>
+        </div>
+
+        <div class="ground-cards" style="height: 600px; overflow-y: auto;">
+            
+            
+        </div>
+    </div>
+    <script src="./admin_collection.js"></script>
+</body>
+</html>

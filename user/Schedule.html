@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule</title>
+    <link rel="stylesheet" href="./Schedule.css">
+</head>
+<body>
+    <header class="header">
+        <a href="../user/dashboard.html">
+            <img src="../back-arrow.png" alt="Back" class="back-icon">
+        </a>
+        <h1>Schedule</h1>
+    </header>
+    <main>
+        <section>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Date</th>
+                        <th scope="col">Venue</th>
+                        <th scope="col">Time</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- <tr>
+                        <td><strong>10-01-2025</strong></td>
+                        <td>King's Area, Bashundhara</td>
+                        <td>4:00 PM</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>07-01-2025</strong></td>
+                        <td>Volta, ECR</td>
+                        <td>7:00 PM</td>
+                        <td>pending</td>
+                    </tr> -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- Modal Div -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="close" class="close">&times;</span>
+            <h2>Do you want to cancel it?</h2>
+            <textarea id="reason" placeholder="Reason for cancellation"></textarea>
+
+            <div class="submit_cancel">
+                <button id="cancel_" class="submit">Cancel</button>
+                <button id="submit_" class="submit">Submit</button>
+                
+            </div>
+        </div>
+    </div>
+
+    <script src="./Schedule.js"></script>
+</body>
+</html>

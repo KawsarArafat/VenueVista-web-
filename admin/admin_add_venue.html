@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Ground</title>
+  <link rel="stylesheet" href="./admin_add_venue.css">
+</head>
+<body>
+  <header>
+    <!-- <a href="#" class="back-icon">&larr;</a> -->
+    <h1>Add Ground</h1>
+  </header>
+  
+  <main>
+    <section class="form-section">
+      <div class="input-group">
+        <input type="text" placeholder="Venue Name">
+        <input type="text" placeholder="Location">
+      </div>
+
+      <div class="options">
+        <h2>Options</h2>
+        <div class="button-group">
+          <button class="option-btn1" data-modal="modal1">Football/Cricket +</button>
+          <button class="option-btn2" data-modal="modal2">Badminton +</button>
+          <button class="option-btn3" data-modal="modal3">Swimming Pool +</button>
+        </div>
+      </div>
+
+      <div class="resources">
+        <h2>Additional Resources</h2>
+        <div class="resource-options">
+          <label class="resource-label">
+            <input type="checkbox" class="sports_shop">
+            <div class="custom-checkbox"></div>
+            Sports Shop
+          </label>
+          <label class="resource-label">
+            <input type="checkbox" class="snacks_counter">
+            <div class="custom-checkbox"></div>
+            Snacks Counter
+          </label>
+          <label class="resource-label">
+            <input type="checkbox" class="food_court">
+            <div class="custom-checkbox"></div>
+            Food Court
+          </label>
+        </div>
+      </div>
+
+      <div class="submit-container">
+        <button class="submit-btn">Submit</button>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Modal Popup -->
+  <div id="modal1" class="modal1">
+    <div class="modal1-content">
+      <h2>Details</h2>
+      <div class="modal1-inputs">
+        <input type="text" placeholder="football Length" class="football_length">
+        <input type="text" placeholder="football Width" class="football_width">
+        <input type="text" placeholder="football Capacity" class="football_capacity">
+        <input type="file" class="football_image" accept="image/*">
+      </div>
+      <div class="modal1-actions">
+        <button class="cancel-btn1">Cancel</button>
+        <button class="submit-btn1">Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal2" class="modal2">
+    <div class="modal2-content">
+      <h2>Details</h2>
+      <div class="modal2-inputs">
+        <input type="text" placeholder="badminton Length" class="badminton_length">
+        <input type="text" placeholder="badminton Width" class="badminton_width">
+        <input type="text" placeholder="badminton Capacity" class="badminton_capacity">
+        <input type="file" class="badminton_image" accept="image/*">
+      </div>
+      <div class="modal2-actions">
+        <button class="cancel-btn2">Cancel</button>
+        <button class="submit-btn2">Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal3" class="modal3">
+    <div class="modal3-content">
+      <h2>Details</h2>
+      <div class="modal3-inputs">
+        <input type="text" placeholder="Length" class="swimming_length">
+        <input type="text" placeholder="Width" class="swimming_width">
+        <input type="text" placeholder="Capacity" class="swimming_capacity">
+        <input type="file" class="swimming_image" accept="image/*">
+      </div>
+      <div class="modal3-actions">
+        <button class="cancel-btn3">Cancel</button>
+        <button class="submit-btn3">Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./admin_add_venue.js"></script>
+</body>
+</html>

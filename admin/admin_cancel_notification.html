@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancel Schedule</title>
+    <link rel="stylesheet" href="./admin_cancel_notification.css">
+</head>
+<body>
+    <header class="header">
+        <a href="../admin/admin_search_ground.html">
+            <img src="../back-arrow.png" alt="Back" class="back-icon">
+        </a>
+        <h1>Cancellation</h1>
+    </header>
+    <main>
+        <section>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Name</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Venue</th>
+                        <th scope="col">Time</th>
+                        <th scope="col">Reason</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- <tr>
+                        <td><strong>Kawsar</strong></td>
+                        <td><strong>10-01-2025</strong></td>
+                        <td>King's Area, Bashundhara</td>
+                        <td>4:00 PM</td>
+                        <td>Due to exam</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Diner</strong></td>
+                        <td><strong>07-01-2025</strong></td>
+                        <td>Volta, ECR</td>
+                        <td>7:00 PM</td>
+                        <td>Due to illness</td>
+                    </tr> -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- Modal Div -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <p>Do you accept this cancellation?</p>
+
+            <div class="submit_cancel">
+                <button id="cancel" class="submit">Cancel</button>
+                <button id="submit" class="submit">Accept</button>
+                
+            </div>
+        </div>
+    </div> 
+
+    <script src="./admin_cancel_notification.js"></script>
+</body>
+</html>

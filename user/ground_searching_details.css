@@ -1,0 +1,227 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  color: #333;
+  height: 120vh;
+}
+
+/* Header Styles */
+.header {
+  background-color: #262525;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-size: 1.5rem;
+}
+
+/* Custom Checkbox Styles */
+input[type="checkbox"] {
+  display: none;
+}
+
+input[type="checkbox"] + label {
+  position: relative;
+  padding-left: 30px;
+  cursor: pointer;
+  border-radius: 50%;
+  user-select: none;
+}
+
+input[type="checkbox"] + label:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  border: 2px solid #007bff;
+  border-radius: 4px;
+  background-color: white;
+  transition: background-color 0.3s ease;
+}
+
+input[type="checkbox"]:checked + label:before {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+input[type="checkbox"]:checked + label:after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 6px;
+  height: 12px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+}
+
+.icon {
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.heading {
+  margin: 0 auto;
+}
+
+/* Container Styles */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* Image Section */
+.image-section {
+  flex: 1;
+  max-width: 300px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  height: auto;
+  display: flex;
+
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+.image-section img {
+  
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* All Details Section */
+.all_details {
+  flex: 3;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Select Options */
+.details {
+  margin-bottom: 20px;
+}
+
+.details h2 {
+  font-size: 1.8rem;
+  
+  margin-bottom: 15px;
+}
+
+.option {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 1.2rem;
+}
+
+.circle1, .circle2, .circle3 {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #007bff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Ground Details */
+.ground_details {
+  display: flex; /* Arrange children in a row */
+  flex-wrap: wrap; /* Allow wrapping for smaller screens */
+  gap: 20px; /* Space between each section */
+  margin-bottom: 20px;
+}
+
+.ground_details > div {
+  flex: 1; /* Ensure equal width for each section */
+  min-width: 200px; /* Prevent the sections from shrinking too much */
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ground_details h2 {
+  font-size: 1.5rem;
+  
+  margin-bottom: 10px;
+}
+
+.ground_details p {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Fixed Button */
+.fixed-button {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #28a745;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.fixed-button:hover {
+  background-color: #218838;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.discount {
+  color: red;
+  font-size: 1.5rem;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .header {
+    font-size: 1.2rem;
+    flex-wrap: wrap;
+  }
+
+  .heading {
+    margin: 10px auto;
+    text-align: center;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .image-section {
+    max-width: 100%;
+  }
+
+  .all_details {
+    margin-top: 20px;
+  }
+
+  .ground_details {
+    flex-direction: column; /* Stack sections vertically on smaller screens */
+  }
+}

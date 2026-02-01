@@ -1,0 +1,242 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: row; /* Change to horizontal layout to allow space for the sidebar */
+  height: 100vh;
+}
+
+
+header {
+  padding: 20px;
+  background-color: #1e1e1e;
+  text-align: left;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+/* body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f9;
+} */
+
+/* header {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+} */
+
+/* main {
+  padding: 20px;
+} */
+
+.recommended-section {
+  margin-top: 20px;
+}
+
+.recommended-scroller {
+  display: flex;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.venue-card {
+  background-color: #2a2a2a;
+  /* color: white; */
+   border: 0.1px transparent #ddd; 
+  border-radius: 8px;
+  margin-right: 10px;
+  padding: 10px;
+  width: 200px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.venue-card:hover{
+  transform: translateY(-10px); /* Slight lift effect */
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3); 
+}
+
+.venue-image {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.venue-name {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #fdfbfb;
+}
+/* Add this CSS for the discount badge */
+.badge {
+  background-color: #ff0000; /* Red background for the discount badge */
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-left: 10px; /* Space between title and discount badge */
+}
+
+.logo {
+  width: 70px; /* Adjust sidebar width */
+  background-color: #1e1e1e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px 0;
+  gap: 20px; /* Add space between icons */
+}
+
+.logo div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  background-color: #2a2a2a;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.logo div:hover {
+  background-color: #444;
+  transform: scale(1.1); /* Slight zoom effect on hover */
+}
+
+.logo div i {
+  font-size: 20px;
+}
+
+.content {
+  flex: 1; /* Take the remaining space */
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.recommended, .events {
+  margin-bottom: 20px;
+}
+
+.recommended h2, .events h2 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.recommended-scroller {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding-bottom: 10px;
+}
+
+.recommended-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  min-width: 250px;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #2a2a2a;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+/* Add this CSS for the discount badge */
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #ff0000; /* Red background for the discount badge */
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  z-index: 1;
+}
+
+.card:hover {
+  transform: translateY(-10px); /* Slight lift effect */
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3); /* Soft shadow effect */
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.events-scroller {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.event-card {
+  background-color: #2a2a2a;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-10px); /* Slight lift effect */
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3); /* Soft shadow effect */
+}
+
+.event-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.event-card p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.event-card span {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.loguot {
+  text-decoration: none;
+}
+
+.loguot a {
+  color: white;
+  font-size: 24px;
+  transition: color 0.3s ease;
+}
+
+.loguot a:hover {
+  color: #ff4b2b; /* Change color on hover */
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grounds Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="./admin_search_ground.css">
+</head>
+<body>
+  <div class="sidebar">
+    
+    <a href="../admin/admin_collection.html" class="sidebar-icon">
+      <i class="fa-solid fa-magnifying-glass-dollar" id="collection"></i>
+    </a>
+    <a href="../admin/admin_cancel_notification.html" class="sidebar-icon">
+      <i class="fa-solid fa-ban" id="cancellation"></i>
+    </a>
+    <a href="../admin/admin_event_noti.html" class="sidebar-icon">
+      <i class="fa-solid fa-calendar-days" id="event-history"></i>
+    </a>
+    <a href="../admin/admin_log_in.html" class="sidebar-icon">
+      <i class="fa-solid fa-right-from-bracket" id="logout"></i>
+    </a>
+    
+  </div>
+  
+  <div class="main-content">
+    <header>
+      <h5 class="dashboard-heading">Dashboard</h5>
+      <div class="header-row">
+        <h1>Grounds</h1>
+        <button class="add-venue-btn" ><a href="../admin/admin_add_venue.html" class="sidebar-icon">+ Add Venue</a></button>
+      </div>
+    </header>
+    <section class="options-section">
+      <!-- <h2>Select your options</h2>
+      <div class="radio-options">
+        <input type="checkbox" name="option"> Football/Cricket
+        <input type="checkbox" name="option"> Badminton
+        <input type="checkbox" name="option"> Swimming Pool
+      </div> -->
+      <div class="search-section">
+        <div class="search-box">
+          <input type="text" placeholder="Search For Ground" id="name">
+        </div>
+        <div class="date-box">
+          <input type="date" id="date">
+        </div>
+      </div>
+    </section>
+    
+    <section class="grounds-section">
+      <h2>Grounds</h2>
+      <div class="ground-cards">
+
+        
+      </div>
+
+    </section>
+  
+  <script src="./admin_search_ground.js"></script>
+</body>
+</html>

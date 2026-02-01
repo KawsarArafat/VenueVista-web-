@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./public/css/LandingPage.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Landing Page</title>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <!-- <img src=".public/images/logonew,jpg.jpg" alt="VenueVista logo"> -->
+            <h1>VenueVista</h1>
+        </div>
+        <nav>
+            <ul>
+                <!-- <li><a href="./user/dashboard.html">Dashboard</a></li> -->
+                <li><a href="./pages/About.html">About</a></li>
+                <li><a href="./pages/FAQPAGE.html">FAQ</a></li>
+                <li><a href="./pages/CONTACTUS.html">Contact</a></li>
+                <li><button class="theme-toggle-btn">Dark Mode</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Your Ultimate Destination</h1>
+            <p>Seamless sports facility bookings, real-time availability, and effortless event planning—all in one place.</p>
+            <div class="login-option">
+                <a href="./admin/admin_log_in.html"><button class="admin-login">Admin Login</button></a>
+                <a href="./auth/user_login.html"><button>User Login</button></a>
+            </div>
+        </section>
+
+        <div class="image-container">
+            <img src="./public/images/football.jpg" alt="Football field">
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 VenueVista. All Rights Reserved.</p>
+            <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Help Center</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script>
+        const toggleThemeBtn = document.querySelector(".theme-toggle-btn");
+        toggleThemeBtn.addEventListener("click", () => {
+            const currentTheme = document.documentElement.getAttribute("data-theme");
+            const newTheme = currentTheme === "light-theme" ? "dark-theme" : "light-theme";
+            document.documentElement.setAttribute("data-theme", newTheme);
+            toggleThemeBtn.textContent = newTheme === "light-theme" ? "Dark Mode" : "Light Mode";
+        });
+    </script>
+    
+</body>
+</html>
